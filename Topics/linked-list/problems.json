@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-11-29T13:02:04.130Z",
+  "updatedAt": "2026-11-29T13:02:13.684Z",
   "problems": [
     {
       "frontendId": "19",
@@ -84,6 +84,26 @@
           "path": "0203-remove-linked-list-elements/0203-remove-linked-list-elements.c",
           "sha": "1ff8017426e74f75930808feac04a974f616b04d",
           "lastSyncedAt": "2026-10-30T01:39:25.259Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "206",
+      "title": "Reverse Linked List",
+      "slug": "reverse-linked-list",
+      "problemName": "0206-reverse-linked-list",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-linked-list/",
+      "folderPath": "0206-reverse-linked-list/",
+      "readmePath": "0206-reverse-linked-list/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0206-reverse-linked-list.c",
+          "path": "0206-reverse-linked-list/0206-reverse-linked-list.c",
+          "sha": "146b9ab6e69222a440333aa3ab82c8dca0e639a0",
+          "lastSyncedAt": "2026-11-29T13:02:13.684Z"
         }
       ]
     }
