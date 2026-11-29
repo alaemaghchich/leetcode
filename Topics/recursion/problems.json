@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-11-29T13:03:01.764Z",
+  "updatedAt": "2026-11-29T13:04:34.046Z",
   "problems": [
     {
       "frontendId": "21",
@@ -23,7 +23,7 @@
           "filename": "0021-merge-two-sorted-lists.c",
           "path": "0021-merge-two-sorted-lists/0021-merge-two-sorted-lists.c",
           "sha": "0e40fbc9a99b0d17b4b62860838ba396223ffb01",
-          "lastSyncedAt": "2026-10-30T01:42:06.092Z"
+          "lastSyncedAt": "2026-11-29T13:04:34.046Z"
         }
       ]
     },
