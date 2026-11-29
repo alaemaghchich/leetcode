@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-29T13:05:00.370Z",
+  "updatedAt": "2026-11-29T13:05:06.417Z",
   "problems": [
     {
       "frontendId": "7",
@@ -63,7 +63,7 @@
           "filename": "0013-roman-to-integer.js",
           "path": "0013-roman-to-integer/0013-roman-to-integer.js",
           "sha": "fb4d48286355f3396757c29aeb608b2c1460c4c7",
-          "lastSyncedAt": "2026-10-30T01:42:48.334Z"
+          "lastSyncedAt": "2026-11-29T13:05:06.417Z"
         }
       ]
     },
