@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-11-29T13:03:01.764Z",
+  "updatedAt": "2026-11-29T13:03:10.163Z",
   "problems": [
     {
       "frontendId": "7",
@@ -23,7 +23,7 @@
           "filename": "0007-reverse-integer.c",
           "path": "0007-reverse-integer/0007-reverse-integer.c",
           "sha": "271b675e231e238281ebaf3c61fba59935885622",
-          "lastSyncedAt": "2026-10-30T01:40:14.795Z"
+          "lastSyncedAt": "2026-11-29T13:03:10.163Z"
         }
       ]
     },
