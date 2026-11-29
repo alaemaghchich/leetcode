@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-11-29T13:02:51.365Z",
+  "updatedAt": "2026-11-29T13:03:13.285Z",
   "problems": [
     {
       "frontendId": "19",
@@ -183,7 +183,7 @@
           "filename": "0189-rotate-array.c",
           "path": "0189-rotate-array/0189-rotate-array.c",
           "sha": "842bc5a3a7319e795669c3d0248932e15465835a",
-          "lastSyncedAt": "2026-10-30T01:40:18.938Z"
+          "lastSyncedAt": "2026-11-29T13:03:13.285Z"
         }
       ]
     },
