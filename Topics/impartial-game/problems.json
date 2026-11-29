@@ -5,7 +5,7 @@
     "name": "Impartial Game",
     "tagId": "122083"
   },
-  "updatedAt": "2026-10-30T01:41:36.215Z",
+  "updatedAt": "2026-11-29T13:04:11.492Z",
   "problems": [
     {
       "frontendId": "292",
@@ -23,7 +23,7 @@
           "filename": "0292-nim-game.c",
           "path": "0292-nim-game/0292-nim-game.c",
           "sha": "a4ac1db1b7a277244449c1634bb56748a7768165",
-          "lastSyncedAt": "2026-10-30T01:41:36.215Z"
+          "lastSyncedAt": "2026-11-29T13:04:11.492Z"
         }
       ]
     }
