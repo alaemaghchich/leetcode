@@ -5,7 +5,7 @@
     "name": "Linked List",
     "tagId": "7"
   },
-  "updatedAt": "2026-11-29T13:02:35.681Z",
+  "updatedAt": "2026-11-29T13:02:38.934Z",
   "problems": [
     {
       "frontendId": "19",
@@ -123,7 +123,7 @@
           "filename": "0203-remove-linked-list-elements.c",
           "path": "0203-remove-linked-list-elements/0203-remove-linked-list-elements.c",
           "sha": "1ff8017426e74f75930808feac04a974f616b04d",
-          "lastSyncedAt": "2026-10-30T01:39:25.259Z"
+          "lastSyncedAt": "2026-11-29T13:02:38.934Z"
         }
       ]
     },
