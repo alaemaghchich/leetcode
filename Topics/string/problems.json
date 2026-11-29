@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-29T13:03:32.587Z",
+  "updatedAt": "2026-11-29T13:04:04.841Z",
   "problems": [
     {
       "frontendId": "8",
@@ -83,7 +83,7 @@
           "filename": "0020-valid-parentheses.php",
           "path": "0020-valid-parentheses/0020-valid-parentheses.php",
           "sha": "509c30b8acf32313dbd53bc9444c47ca4f02b35d",
-          "lastSyncedAt": "2026-10-30T01:41:26.941Z"
+          "lastSyncedAt": "2026-11-29T13:04:04.841Z"
         }
       ]
     },
