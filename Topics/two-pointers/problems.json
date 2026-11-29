@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-11-02T10:06:46.726Z",
+  "updatedAt": "2026-11-29T13:01:48.474Z",
   "problems": [
     {
       "frontendId": "26",
@@ -64,6 +64,26 @@
           "path": "0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.c",
           "sha": "7b9c6623a18a14d2bfd0b6634c3523684ca63472",
           "lastSyncedAt": "2026-10-30T01:40:45.605Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "61",
+      "title": "Rotate List",
+      "slug": "rotate-list",
+      "problemName": "0061-rotate-list",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-list/",
+      "folderPath": "0061-rotate-list/",
+      "readmePath": "0061-rotate-list/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0061-rotate-list.c",
+          "path": "0061-rotate-list/0061-rotate-list.c",
+          "sha": "75821a36584a1651ebdcfcda97c47166d08ec0a9",
+          "lastSyncedAt": "2026-11-29T13:01:48.474Z"
         }
       ]
     },
