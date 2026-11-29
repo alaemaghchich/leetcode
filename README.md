@@ -6,19 +6,16 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 31 | 28 | 3 | 0 |
+| 38 | 32 | 6 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 3 days | 22 |
+| 1 days | 3 days | 25 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-04-26 | 1 |
-| 2026-04-30 | 1 |
-| 2026-07-06 | 1 |
 | 2026-07-12 | 1 |
 | 2026-07-18 | 1 |
 | 2026-07-22 | 1 |
@@ -28,23 +25,26 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | 2026-09-07 | 2 |
 | 2026-09-08 | 1 |
 | 2026-09-30 | 1 |
-| 2026-10-30 | 1 |
+| 2026-10-30 | 3 |
+| 2026-10-31 | 2 |
 | 2026-11-02 | 1 |
+| 2026-11-22 | 1 |
+| 2026-11-29 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 10 | 32% |
-| String | 10 | 32% |
-| Database | 7 | 23% |
-| Math | 7 | 23% |
-| Two Pointers | 7 | 23% |
-| Hash Table | 3 | 10% |
-| Recursion | 3 | 10% |
-| Binary Search | 2 | 6% |
-| Linked List | 2 | 6% |
-| Boyer–Moore String-Search Algorithm | 1 | 3% |
+| String | 11 | 29% |
+| Array | 10 | 26% |
+| Two Pointers | 10 | 26% |
+| Database | 7 | 18% |
+| Linked List | 7 | 18% |
+| Math | 7 | 18% |
+| Hash Table | 4 | 11% |
+| Recursion | 4 | 11% |
+| Binary Search | 2 | 5% |
+| Bit Manipulation | 1 | 3% |
 
 ## Topics
 
@@ -52,30 +52,33 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | --- | ---: |
 | [Array](Topics/array/) | 10 |
 | [Binary Search](Topics/binary-search/) | 2 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 1 |
 | [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
 | [Bracket Sequences](Topics/bracket-sequences/) | 1 |
 | [Brainteaser](Topics/brainteaser/) | 1 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Database](Topics/database/) | 7 |
+| [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 1 |
+| [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Game Theory](Topics/game-theory/) | 1 |
-| [Hash Table](Topics/hash-table/) | 3 |
+| [Hash Table](Topics/hash-table/) | 4 |
 | [Impartial Game](Topics/impartial-game/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Linked List](Topics/linked-list/) | 2 |
+| [Linked List](Topics/linked-list/) | 7 |
 | [Math](Topics/math/) | 7 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Minimax](Topics/minimax-algorithm/) | 1 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Nim Game](Topics/nim-game/) | 1 |
 | [Quicksort](Topics/quicksort/) | 1 |
-| [Recursion](Topics/recursion/) | 3 |
+| [Recursion](Topics/recursion/) | 4 |
 | [Simulation](Topics/simulation/) | 1 |
 | [Sorting](Topics/sorting/) | 1 |
 | [Stack](Topics/stack/) | 1 |
-| [String](Topics/string/) | 10 |
+| [String](Topics/string/) | 11 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 7 |
+| [Two Pointers](Topics/two-pointers/) | 10 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
