@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2026-10-30T01:39:46.494Z",
+  "updatedAt": "2026-11-29T13:02:51.365Z",
   "problems": [
     {
       "frontendId": "75",
@@ -23,7 +23,7 @@
           "filename": "0075-sort-colors.c",
           "path": "0075-sort-colors/0075-sort-colors.c",
           "sha": "56e72efacafa8ba1abdd66a5055141ac6b465619",
-          "lastSyncedAt": "2026-10-30T01:39:46.494Z"
+          "lastSyncedAt": "2026-11-29T13:02:51.365Z"
         }
       ]
     }
