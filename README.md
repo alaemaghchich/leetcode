@@ -6,17 +6,16 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 38 | 32 | 6 | 0 |
+| 40 | 34 | 6 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 3 days | 25 |
+| 1 days | 3 days | 26 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-07-12 | 1 |
 | 2026-07-18 | 1 |
 | 2026-07-22 | 1 |
 | 2026-08-19 | 1 |
@@ -30,19 +29,20 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | 2026-11-02 | 1 |
 | 2026-11-22 | 1 |
 | 2026-11-29 | 2 |
+| 2026-12-07 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| String | 11 | 29% |
-| Array | 10 | 26% |
-| Two Pointers | 10 | 26% |
+| String | 13 | 33% |
+| Two Pointers | 11 | 28% |
+| Array | 10 | 25% |
 | Database | 7 | 18% |
 | Linked List | 7 | 18% |
 | Math | 7 | 18% |
-| Hash Table | 4 | 11% |
-| Recursion | 4 | 11% |
+| Hash Table | 4 | 10% |
+| Recursion | 4 | 10% |
 | Binary Search | 2 | 5% |
 | Bit Manipulation | 1 | 3% |
 
@@ -66,19 +66,20 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [Impartial Game](Topics/impartial-game/) | 1 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Linked List](Topics/linked-list/) | 7 |
-| [Math](Topics/math/) | 7 |
+| [Math](Topics/math/) | 8 |
 | [Memoization](Topics/memoization/) | 1 |
 | [Minimax](Topics/minimax-algorithm/) | 1 |
 | [Newton's Method](Topics/newtons-method/) | 1 |
 | [Nim Game](Topics/nim-game/) | 1 |
+| [number-theory](Topics/number-theory/) | 0 |
 | [Quicksort](Topics/quicksort/) | 1 |
 | [Recursion](Topics/recursion/) | 4 |
-| [Simulation](Topics/simulation/) | 1 |
+| [Simulation](Topics/simulation/) | 2 |
 | [Sorting](Topics/sorting/) | 1 |
 | [Stack](Topics/stack/) | 1 |
-| [String](Topics/string/) | 11 |
+| [String](Topics/string/) | 13 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Trie](Topics/trie/) | 1 |
-| [Two Pointers](Topics/two-pointers/) | 10 |
+| [Two Pointers](Topics/two-pointers/) | 11 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
