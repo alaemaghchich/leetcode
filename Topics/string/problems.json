@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-11-29T13:05:06.417Z",
+  "updatedAt": "2026-12-07T19:16:16.329Z",
   "problems": [
     {
       "frontendId": "8",
@@ -144,6 +144,26 @@
           "path": "0125-valid-palindrome/0125-valid-palindrome.c",
           "sha": "d8422faecdfbe0adc807c011f19ef2aa12e689c5",
           "lastSyncedAt": "2026-11-29T13:02:08.130Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "344",
+      "title": "Reverse String",
+      "slug": "reverse-string",
+      "problemName": "0344-reverse-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-string/",
+      "folderPath": "0344-reverse-string/",
+      "readmePath": "0344-reverse-string/README.md",
+      "solutions": [
+        {
+          "language": "C",
+          "extension": ".c",
+          "filename": "0344-reverse-string.c",
+          "path": "0344-reverse-string/0344-reverse-string.c",
+          "sha": "f29a40ffaba56f5a2abd388f8cbb00f0f0fba508",
+          "lastSyncedAt": "2026-12-07T19:16:16.329Z"
         }
       ]
     },
